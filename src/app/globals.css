@@ -1,20 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
-  /* Axon Intelligence Native Theme Tokens */
-  --background: #0F1117;
-  --background-light: #FFFFFF;
-  --primary: #3B6EF5;
+  /* Axon Intelligence Web Theme (Fiverr/Upwork style) */
+  --primary-green: #10B981;
+  --primary-dark: #0A0F1C;
+  --secondary-dark: #161B26;
+  --accent-red: #EF4444;
+  --accent-orange: #F59E0B;
   
-  --gradient-start: #284AA3;
-  --gradient-mid: #1D2C58;
-  --gradient-end: #1A3681;
+  --bg-light: #F9FAFB;
+  --bg-white: #FFFFFF;
   
-  --text-primary: #FFFFFF;
-  --text-secondary: #8B949E;
+  --text-dark: #111827;
+  --text-muted: #6B7280;
+  --text-light: #9CA3AF;
   
-  --card-bg: rgba(26, 29, 39, 0.6);
-  --card-border: rgba(255, 255, 255, 0.08);
+  --border-light: #E5E7EB;
+  --border-lighter: #F3F4F6;
+  
+  --hero-bg: var(--primary-dark);
+  --hero-text: #FFFFFF;
 }
 
 * {
@@ -26,8 +31,8 @@
 html, body {
   height: 100%;
   font-family: 'Inter', sans-serif;
-  background-color: var(--background);
-  color: var(--text-primary);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
   overflow-x: hidden;
   scroll-behavior: smooth;
   letter-spacing: -0.01em;
@@ -40,6 +45,45 @@ a {
 
 h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.03em;
+  color: var(--text-dark);
+}
+
+/* Base Utility Classes */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-green);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #0d9668;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-dark);
+  border: 1px solid var(--border-light);
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  border-color: var(--text-dark);
 }
 
 /* Animations */
@@ -56,10 +100,3 @@ h1, h2, h3, h4, h5, h6 {
 .delay-1 { animation-delay: 0.15s; }
 .delay-2 { animation-delay: 0.3s; }
 .delay-3 { animation-delay: 0.45s; }
-
-.gradient-text {
-  background: linear-gradient(135deg, var(--primary), #8B5CF6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}

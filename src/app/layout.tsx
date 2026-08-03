@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
-  title: "Axon Intelligence | Hire Top Freelancers",
-  description: "Discover, hire, and manage elite freelance talent seamlessly with Axon Intelligence.",
+  title: "Axon Intelligence | Freelance Services Marketplace",
+  description: "Find the perfect freelance services for your business with Axon Intelligence.",
 };
 
 export default function RootLayout({
@@ -25,9 +20,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className={inter.className}>
         <Navbar />
-        {children}
+        <main>{children}</main>
       </body>
     </html>
   );
